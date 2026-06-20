@@ -1,0 +1,10 @@
+{
+  "extension_name": {
+    "message": "LitReader - Academic Paper Assistant",
+    "description": "Extension name"
+  },
+  "extension_description": {
+    "message": "Help researchers and students quickly ask questions, analyze content, and get summaries when reading academic papers",
+    "description": "Extension description"
+  }
+}

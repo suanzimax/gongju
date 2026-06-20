@@ -1,0 +1,10 @@
+{
+  "extension_name": {
+    "message": "LitReader - 文献智能阅读助手",
+    "description": "Extension name"
+  },
+  "extension_description": {
+    "message": "帮助研究人员和学生在阅读学术论文时快速提问、分析内容、获取摘要",
+    "description": "Extension description"
+  }
+}
